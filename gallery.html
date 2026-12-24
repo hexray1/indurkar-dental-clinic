@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en-IN">
+<html lang="en-IN" data-scroll-compat>
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <script>document.documentElement.classList.add('js')</script>
@@ -10,13 +10,15 @@
 <meta property="og:title" content="Gallery | Indurkar Dental Clinic, Nanded"><meta property="og:description" content="Inside the calm, modern, hygienic world of Indurkar Dental Clinic, Nanded — treatment rooms, technology and smiles. Rated 5.0★, open daily 9 AM–10 PM.">
 <meta property="og:url" content="https://indurkar-dental-clinic.vercel.app/gallery"><meta property="og:image" content="https://images.pexels.com/photos/4269268/pexels-photo-4269268.jpeg?auto=compress&cs=tinysrgb&w=1200">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#170B33">
+<meta name="theme-color" content="#08051A">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://images.pexels.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Manrope:wght@400..800&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Devanagari:wght@500;600;700&display=swap" rel="stylesheet">
+<script>try{if(!sessionStorage.getItem('v3-seen'))document.documentElement.classList.add('v3-preload')}catch(e){}</script>
 <link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/v3.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dentist", "@id": "https://indurkar-dental-clinic.vercel.app/#clinic", "name": "INDURKAR DENTAL CLINIC", "alternateName": "इंदूरकर दातांचा दवाखाना", "url": "https://indurkar-dental-clinic.vercel.app/", "telephone": "+91-84838-38268", "address": {"@type": "PostalAddress", "streetAddress": "Near Shetkari Putla, Taroda Kh. Naka", "addressLocality": "Nanded", "addressRegion": "Maharashtra", "postalCode": "431605", "addressCountry": "IN"}, "geo": {"@type": "GeoCoordinates", "latitude": 19.1844115, "longitude": 77.3007414}, "hasMap": "https://maps.app.goo.gl/aVoQ8NuvNbZgc5YG6", "openingHoursSpecification": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "09:00", "closes": "22:00"}, "isAccessibleForFree": false, "amenityFeature": {"@type": "LocationFeatureSpecification", "name": "Wheelchair accessible entrance", "value": true}}</script>
 </head>
 <body class="">
@@ -98,6 +100,56 @@
     <img class="" src="https://images.pexels.com/photos/9951403/pexels-photo-9951403.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Clinicians reviewing a dental scan together" width="1600" height="1067" style="aspect-ratio:4/3" loading="lazy" decoding="async"><span class="gallery__cap">Clinicians reviewing a dental scan together</span></button></div>
 <p class="note" data-reveal>Imagery illustrates modern dental care and settings. Visit us at Taroda Kh. Naka to experience the clinic in person — open daily 9 AM–10 PM.</p>
 </div></section>
+<section class="section smile-slider-section" aria-labelledby="smile-slider-title">
+  <div class="container">
+    <p class="section-label"><span>◆</span> Smile explorer</p>
+    <div class="smile-slider-head">
+      <h2 id="smile-slider-title">One smile, <em>two lights.</em></h2>
+      <p class="lead">Drag the handle and watch the same photograph move between
+        studio light and natural colour — a small, honest way to see how light
+        changes a smile. Illustrative imagery only: not a patient and not a
+        treatment result.</p>
+    </div>
+
+    <figure class="smile-slider" data-smile-slider style="--pos:50%">
+      <div class="smile-slider__stage" data-slider-stage>
+        <!-- Base layer: natural colour -->
+        <img class="smile-slider__img smile-slider__img--base"
+             src="https://images.pexels.com/photos/3402510/pexels-photo-3402510.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600"
+             alt="Close-up portrait of a natural, healthy smile in natural colour"
+             width="1600" height="1067" loading="lazy" decoding="async">
+        <!-- Top layer: same photo, studio-light treatment (CSS filter) -->
+        <div class="smile-slider__top" aria-hidden="true">
+          <img class="smile-slider__img smile-slider__img--studio"
+               src="https://images.pexels.com/photos/3402510/pexels-photo-3402510.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600"
+               alt="" width="1600" height="1067" loading="lazy" decoding="async">
+        </div>
+
+        <span class="smile-slider__tag smile-slider__tag--left">Studio light</span>
+        <span class="smile-slider__tag smile-slider__tag--right">Natural colour</span>
+        <span class="smile-slider__hud" aria-hidden="true">◉ SMILE.EXPLORER</span>
+
+        <div class="smile-slider__handle" data-slider-handle
+             role="slider" tabindex="0"
+             aria-label="Drag to explore the two colour treatments"
+             aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"
+             aria-valuetext="Half studio light, half natural colour">
+          <span class="smile-slider__knob" aria-hidden="true">
+            <span class="smile-slider__chev smile-slider__chev--l"></span>
+            <span class="smile-slider__chev smile-slider__chev--r"></span>
+          </span>
+        </div>
+      </div>
+      <figcaption class="smile-slider__cap">
+        <span class="smile-slider__drag">Drag to explore</span>
+        <span>Same photograph, two colour treatments. Generic imagery —
+          not a patient, not a before/after, not a treatment result.
+          Your own smile is assessed in person: call
+          <a href="tel:+918483838268">084838 38268</a>, 9 AM–10 PM every day.</span>
+      </figcaption>
+    </figure>
+  </div>
+</section>
 <div class="lightbox" role="dialog" aria-label="Image viewer"><figure class="lightbox__figure">
 <img class="lightbox__img" alt="Gallery image enlarged view" width="1600" height="1067"><figcaption class="lightbox__cap"></figcaption>
 <p class="lightbox__count"></p></figure>
@@ -147,4 +199,5 @@
 <button class="back-top" aria-label="Back to top"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-back-to-top"></use></svg></button>
 <div class="toast" role="status" aria-live="polite"></div>
 <script defer src="/assets/site.js"></script>
+<script defer src="/assets/v3.js"></script>
 </body></html>
