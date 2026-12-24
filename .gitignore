@@ -1,2 +1,6 @@
 lanes/
+lanes-v2/
 .vercel/
+.vercel
+.DS_Store
+*.log

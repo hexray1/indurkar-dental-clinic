@@ -1,0 +1,63 @@
+{
+  "name": "INDURKAR DENTAL CLINIC, Nanded",
+  "short_name": "Indurkar Dental",
+  "description": "Dentist near Shetkari Putla, Taroda Kh. Naka, Nanded 431605. Open daily 9 AM-10 PM. Call +91 84838 38268.",
+  "lang": "en-IN",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#160b2e",
+  "background_color": "#160b2e",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Call the clinic",
+      "short_name": "Call",
+      "url": "/contact",
+      "description": "Call +91 84838 38268"
+    },
+    {
+      "name": "Directions",
+      "short_name": "Visit",
+      "url": "/visit",
+      "description": "Location, hours and directions"
+    },
+    {
+      "name": "Treatments",
+      "short_name": "Treatments",
+      "url": "/treatments",
+      "description": "Dental treatments in Nanded"
+    }
+  ],
+  "categories": [
+    "health",
+    "medical"
+  ]
+}
